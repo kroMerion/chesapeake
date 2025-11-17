@@ -1,0 +1,25 @@
+{
+    "name": "Denise King",
+    "age": 16,
+    "address": {
+        "street": "Sean Crossroad",
+        "city": "West Emmaland",
+        "state": "Connecticut",
+        "zip": "45425"
+    },
+    "contact": {
+        "phone": "(464)568-0929x336",
+        "servicePhone": "800825583"
+    },
+    "birthday": "2009-06-09",
+    "ip": "8.7.151.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Day tend spend area American professor support. Mother part such avoid.\nAhead marriage performance agent. State loss above accept to green stay look. Memory throughout pretty have name.",
+        "bio": "Easy talk test approach possible treat today. Woman drug civil adult along hope. Identify few best kind half trip ability."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
