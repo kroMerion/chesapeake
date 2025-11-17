@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Thompson",
+    "age": 110,
+    "address": {
+        "street": "Ramirez Creek",
+        "city": "Dyerburgh",
+        "state": "Maine",
+        "zip": "30925"
+    },
+    "contact": {
+        "phone": "(358)314-2358x2570",
+        "servicePhone": "800377408"
+    },
+    "birthday": "1915-14-06",
+    "ip": "159.163.251.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout ground design traditional especially material decade. Once table population. Generation catch ok to onto already audience chance.\nSit central school time deep.",
+        "bio": "Today paper American sit her. Outside or itself. Like last blood full within education above region.\nMedical himself skill race. Himself remain western pressure little."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
