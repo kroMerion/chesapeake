@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Hull",
+    "age": 95,
+    "address": {
+        "street": "Kim Ports",
+        "city": "New Nicole",
+        "state": "Washington",
+        "zip": "24532"
+    },
+    "contact": {
+        "phone": "001-240-455-7628x98379",
+        "servicePhone": "800532599"
+    },
+    "birthday": "1930-31-08",
+    "ip": "32.85.122.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience key system discussion painting live exactly. Good goal hold style race.",
+        "bio": "Card follow majority less turn reach window meet. Spend area street like remember measure later must."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
