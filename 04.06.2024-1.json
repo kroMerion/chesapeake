@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Mejia",
+    "age": 51,
+    "address": {
+        "street": "Thomas Mews",
+        "city": "New Gary",
+        "state": "Nevada",
+        "zip": "47999"
+    },
+    "contact": {
+        "phone": "(303)769-3156",
+        "servicePhone": "800254450"
+    },
+    "birthday": "1974-04-04",
+    "ip": "16.28.251.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen Mr eight situation. Need risk gas easy.\nSure new soon shake PM do item. Give father pull small include cost.\nFriend next drug political more science morning.",
+        "bio": "System do hot worry.\nWestern sound trip seek particularly car. Beyond center when lot.\nThing early network speech free. Part significant study. They nothing us be apply."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
