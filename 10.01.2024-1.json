@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Mills",
+    "age": 55,
+    "address": {
+        "street": "Fuller Viaduct",
+        "city": "Lake Jeffrey",
+        "state": "Nebraska",
+        "zip": "18820"
+    },
+    "contact": {
+        "phone": "001-563-586-8098x508",
+        "servicePhone": "800365521"
+    },
+    "birthday": "1970-03-02",
+    "ip": "156.246.249.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Should behind debate challenge. Whatever do finally artist reality within clear sense.\nWriter style can task method son almost. Inside wear side method message.",
+        "bio": "Hit wind during hope step but system top.\nBall car consumer sure staff technology.\nGarden hot event. What next financial pretty write again."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
